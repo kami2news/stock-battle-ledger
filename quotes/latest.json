@@ -1,66 +1,66 @@
 {
- "fetchedAt": "2026-12-02 09:20:05",
+ "fetchedAt": "2026-12-02 09:30:05",
  "quotes": {
   "4502": {
    "name": "武田薬品工業",
-   "price": 7006,
-   "time": "2026-12-02 09:05:05",
+   "price": 6950,
+   "time": "2026-12-02 09:15:04",
    "prevClose": 7167,
    "source": "Yahoo Finance chart API"
   },
   "6501": {
    "name": "日立製作所",
-   "price": 5550,
-   "time": "2026-12-02 09:05:05",
+   "price": 5521,
+   "time": "2026-12-02 09:15:03",
    "prevClose": 5372,
    "source": "Yahoo Finance chart API"
   },
   "7203": {
    "name": "トヨタ自動車",
-   "price": 3409,
-   "time": "2026-12-02 09:05:05",
+   "price": 3396,
+   "time": "2026-12-02 09:15:02",
    "prevClose": 3443,
    "source": "Yahoo Finance chart API"
   },
   "8035": {
    "name": "東京エレクトロン",
-   "price": 8605,
-   "time": "2026-12-01 15:30:00",
-   "prevClose": 8723,
+   "price": 9188,
+   "time": "2026-12-02 09:15:05",
+   "prevClose": 8605,
    "source": "Yahoo Finance chart API"
   },
   "8058": {
    "name": "三菱商事",
-   "price": 5391,
-   "time": "2026-12-02 09:05:05",
+   "price": 5316,
+   "time": "2026-12-02 09:15:04",
    "prevClose": 5340,
    "source": "Yahoo Finance chart API"
   },
   "8306": {
    "name": "三菱UFJフィナンシャル・グループ",
-   "price": 3339,
-   "time": "2026-12-02 09:05:05",
+   "price": 3338,
+   "time": "2026-12-02 09:15:05",
    "prevClose": 3274,
    "source": "Yahoo Finance chart API"
   },
   "9432": {
    "name": "NTT",
-   "price": 167.6,
-   "time": "2026-12-02 09:05:04",
+   "price": 167.5,
+   "time": "2026-12-02 09:15:04",
    "prevClose": 168.5,
    "source": "Yahoo Finance chart API"
   },
   "9433": {
    "name": "KDDI",
-   "price": 2746.5,
-   "time": "2026-12-02 09:05:05",
+   "price": 2738.5,
+   "time": "2026-12-02 09:15:05",
    "prevClose": 2782,
    "source": "Yahoo Finance chart API"
   },
   "N225": {
    "name": "日経平均",
-   "price": 61072.76,
-   "time": "2026-12-02 09:05:05",
+   "price": 61473.36,
+   "time": "2026-12-02 09:15:00",
    "prevClose": 60355.85,
    "source": "Yahoo Finance chart API"
   }
