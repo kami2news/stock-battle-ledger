@@ -1,67 +1,67 @@
 {
- "fetchedAt": "2026-12-04 09:10:06",
+ "fetchedAt": "2026-12-04 09:20:05",
  "quotes": {
   "4502": {
    "name": "武田薬品工業",
-   "price": 7413,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 7122,
+   "price": 7303,
+   "time": "2026-12-04 09:05:05",
+   "prevClose": 7413,
    "source": "Yahoo Finance chart API"
   },
   "6501": {
    "name": "日立製作所",
-   "price": 5768,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 5545,
+   "price": 5770,
+   "time": "2026-12-04 09:05:04",
+   "prevClose": 5768,
    "source": "Yahoo Finance chart API"
   },
   "7203": {
    "name": "トヨタ自動車",
-   "price": 3447,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 3409,
+   "price": 3407,
+   "time": "2026-12-04 09:05:05",
+   "prevClose": 3447,
    "source": "Yahoo Finance chart API"
   },
   "8035": {
    "name": "東京エレクトロン",
-   "price": 9170,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 8777,
+   "price": 9205,
+   "time": "2026-12-04 09:05:06",
+   "prevClose": 9170,
    "source": "Yahoo Finance chart API"
   },
   "8058": {
    "name": "三菱商事",
-   "price": 5422,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 5288,
+   "price": 5417,
+   "time": "2026-12-04 09:05:03",
+   "prevClose": 5422,
    "source": "Yahoo Finance chart API"
   },
   "8306": {
    "name": "三菱UFJフィナンシャル・グループ",
-   "price": 3354,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 3295,
+   "price": 3307,
+   "time": "2026-12-04 09:05:05",
+   "prevClose": 3354,
    "source": "Yahoo Finance chart API"
   },
   "9432": {
    "name": "NTT",
-   "price": 169.6,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 167.8,
+   "price": 169.8,
+   "time": "2026-12-04 09:05:02",
+   "prevClose": 169.6,
    "source": "Yahoo Finance chart API"
   },
   "9433": {
    "name": "KDDI",
-   "price": 2818.5,
-   "time": "2026-12-03 15:30:00",
-   "prevClose": 2782.5,
+   "price": 2773.5,
+   "time": "2026-12-04 09:05:06",
+   "prevClose": 2818.5,
    "source": "Yahoo Finance chart API"
   },
   "N225": {
    "name": "日経平均",
-   "price": 61609.9,
-   "time": "2026-12-03 15:45:03",
-   "prevClose": 60632.73,
+   "price": 61670.67,
+   "time": "2026-12-04 09:04:55",
+   "prevClose": 61609.9,
    "source": "Yahoo Finance chart API"
   }
  }
