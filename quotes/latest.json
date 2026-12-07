@@ -1,66 +1,66 @@
 {
- "fetchedAt": "2026-12-07 13:08:52",
+ "fetchedAt": "2026-12-07 13:10:06",
  "quotes": {
   "4502": {
    "name": "武田薬品工業",
-   "price": 7414,
-   "time": "2026-12-07 12:53:42",
+   "price": 7412,
+   "time": "2026-12-07 12:55:00",
    "prevClose": 7394,
    "source": "Yahoo Finance chart API"
   },
   "6501": {
    "name": "日立製作所",
-   "price": 5680,
-   "time": "2026-12-07 12:53:40",
+   "price": 5679,
+   "time": "2026-12-07 12:55:02",
    "prevClose": 5682,
    "source": "Yahoo Finance chart API"
   },
   "7203": {
    "name": "トヨタ自動車",
    "price": 3517,
-   "time": "2026-12-07 12:53:47",
+   "time": "2026-12-07 12:54:54",
    "prevClose": 3474,
    "source": "Yahoo Finance chart API"
   },
   "8035": {
    "name": "東京エレクトロン",
-   "price": 8339,
-   "time": "2026-12-07 12:53:50",
+   "price": 8330,
+   "time": "2026-12-07 12:55:05",
    "prevClose": 8536,
    "source": "Yahoo Finance chart API"
   },
   "8058": {
    "name": "三菱商事",
-   "price": 5350,
-   "time": "2026-12-07 12:53:49",
+   "price": 5347,
+   "time": "2026-12-07 12:55:00",
    "prevClose": 5335,
    "source": "Yahoo Finance chart API"
   },
   "8306": {
    "name": "三菱UFJフィナンシャル・グループ",
-   "price": 3244,
-   "time": "2026-12-07 12:53:50",
+   "price": 3242,
+   "time": "2026-12-07 12:55:02",
    "prevClose": 3271,
    "source": "Yahoo Finance chart API"
   },
   "9432": {
    "name": "NTT",
-   "price": 173.7,
-   "time": "2026-12-07 12:53:50",
+   "price": 173.6,
+   "time": "2026-12-07 12:54:59",
    "prevClose": 173.5,
    "source": "Yahoo Finance chart API"
   },
   "9433": {
    "name": "KDDI",
-   "price": 2844.5,
-   "time": "2026-12-07 12:53:39",
+   "price": 2843,
+   "time": "2026-12-07 12:55:04",
    "prevClose": 2802,
    "source": "Yahoo Finance chart API"
   },
   "N225": {
    "name": "日経平均",
-   "price": 59865.4,
-   "time": "2026-12-07 12:53:50",
+   "price": 59834.51,
+   "time": "2026-12-07 12:54:55",
    "prevClose": 59944.73,
    "source": "Yahoo Finance chart API"
   }
