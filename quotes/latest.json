@@ -1,67 +1,67 @@
 {
- "fetchedAt": "2026-12-10 15:40:05",
+ "fetchedAt": "2026-12-11 09:08:45",
  "quotes": {
   "4502": {
    "name": "武田薬品工業",
-   "price": 7188,
-   "time": "2026-12-10 15:24:57",
+   "price": 7207,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 7224,
    "source": "Yahoo Finance chart API"
   },
   "6501": {
    "name": "日立製作所",
-   "price": 5566,
-   "time": "2026-12-10 15:24:58",
+   "price": 5593,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 5562,
    "source": "Yahoo Finance chart API"
   },
   "7203": {
    "name": "トヨタ自動車",
-   "price": 3381,
-   "time": "2026-12-10 15:24:59",
+   "price": 3373,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 3368,
    "source": "Yahoo Finance chart API"
   },
   "8035": {
    "name": "東京エレクトロン",
-   "price": 8059,
-   "time": "2026-12-10 15:24:58",
+   "price": 8025,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 8078,
    "source": "Yahoo Finance chart API"
   },
   "8058": {
    "name": "三菱商事",
-   "price": 5301,
-   "time": "2026-12-10 15:24:57",
+   "price": 5282,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 5250,
    "source": "Yahoo Finance chart API"
   },
   "8306": {
    "name": "三菱UFJフィナンシャル・グループ",
-   "price": 3191,
-   "time": "2026-12-10 15:25:00",
+   "price": 3184,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 3167,
    "source": "Yahoo Finance chart API"
   },
   "9432": {
    "name": "NTT",
    "price": 174.9,
-   "time": "2026-12-10 15:24:59",
+   "time": "2026-12-10 15:30:00",
    "prevClose": 175.7,
    "source": "Yahoo Finance chart API"
   },
   "9433": {
    "name": "KDDI",
-   "price": 2829,
-   "time": "2026-12-10 15:24:59",
+   "price": 2825,
+   "time": "2026-12-10 15:30:00",
    "prevClose": 2843.5,
    "source": "Yahoo Finance chart API"
   },
   "N225": {
    "name": "日経平均",
-   "price": 59830.19,
-   "time": "2026-12-10 15:25:00",
-   "prevClose": 59354.99,
+   "price": 59814.04,
+   "time": "2026-12-10 15:45:03",
+   "prevClose": 59814.04,
    "source": "Yahoo Finance chart API"
   }
  }
