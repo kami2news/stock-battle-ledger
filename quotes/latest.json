@@ -1,67 +1,67 @@
 {
- "fetchedAt": "2026-12-14 15:40:06",
+ "fetchedAt": "2026-12-15 09:08:43",
  "quotes": {
   "4502": {
    "name": "武田薬品工業",
-   "price": 7229,
-   "time": "2026-12-14 15:24:59",
+   "price": 7255,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 7102,
    "source": "Yahoo Finance chart API"
   },
   "6501": {
    "name": "日立製作所",
-   "price": 5408,
-   "time": "2026-12-14 15:24:58",
+   "price": 5415,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 5306,
    "source": "Yahoo Finance chart API"
   },
   "7203": {
    "name": "トヨタ自動車",
-   "price": 3433,
-   "time": "2026-12-14 15:24:58",
+   "price": 3450,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 3365,
    "source": "Yahoo Finance chart API"
   },
   "8035": {
    "name": "東京エレクトロン",
-   "price": 7850,
-   "time": "2026-12-14 15:24:59",
+   "price": 7821,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 7692,
    "source": "Yahoo Finance chart API"
   },
   "8058": {
    "name": "三菱商事",
-   "price": 5149,
-   "time": "2026-12-14 15:24:57",
+   "price": 5146,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 5149,
    "source": "Yahoo Finance chart API"
   },
   "8306": {
    "name": "三菱UFJフィナンシャル・グループ",
-   "price": 3044,
-   "time": "2026-12-14 15:24:58",
+   "price": 3031,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 3059,
    "source": "Yahoo Finance chart API"
   },
   "9432": {
    "name": "NTT",
-   "price": 176.7,
-   "time": "2026-12-14 15:24:59",
+   "price": 176.6,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 175.7,
    "source": "Yahoo Finance chart API"
   },
   "9433": {
    "name": "KDDI",
-   "price": 2858.5,
-   "time": "2026-12-14 15:24:58",
+   "price": 2850,
+   "time": "2026-12-14 15:30:00",
    "prevClose": 2861.5,
    "source": "Yahoo Finance chart API"
   },
   "N225": {
    "name": "日経平均",
-   "price": 58675.05,
-   "time": "2026-12-14 15:24:55",
-   "prevClose": 57564.61,
+   "price": 58683.56,
+   "time": "2026-12-14 15:45:03",
+   "prevClose": 58683.56,
    "source": "Yahoo Finance chart API"
   }
  }
