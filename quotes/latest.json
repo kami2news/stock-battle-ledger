@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17 09:08:43",
+ "fetchedAt": "2026-12-17 09:10:05",
  "quotes": {
   "4502": {
    "name": "武田薬品工業",
@@ -61,7 +61,7 @@
    "name": "日経平均",
    "price": 58033.11,
    "time": "2026-12-16 15:45:03",
-   "prevClose": 58198.21,
+   "prevClose": 58033.11,
    "source": "Yahoo Finance chart API"
   }
  }
